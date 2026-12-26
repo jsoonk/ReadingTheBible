@@ -1,0 +1,6 @@
+* 실행 순서 *
+
+1. 압축을 풀고 npm install을 실행합니다.
+2. npx expo install --fix로 Expo 버전에 맞게 패키지 버전을 맞춥니다.
+3. npx expo start를 실행하고 휴대폰 Expo Go 앱으로 QR 코드를 스캔합니다.
+4. 스토어 배포는 eas build --platform android 또는 ios로 합니다.
