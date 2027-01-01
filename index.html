@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 주바라봄 성경읽기</title>
+<meta name="description" content="창세기부터 요한계시록까지, 1년 1독을 위한 매일 성경읽기표입니다. 오늘의 말씀을 읽고 체크하세요.">
+<meta name="theme-color" content="#c62828">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="주바라봄">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="canonical" href="https://reading-bible365.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 주바라봄 성경읽기">
+<meta property="og:title" content="2027 주바라봄 성경읽기">
+<meta property="og:description" content="창세기부터 요한계시록까지, 1년 1독을 위한 매일 성경읽기표입니다. 오늘의 말씀을 읽고 체크하세요.">
+<meta property="og:url" content="https://reading-bible365.org/">
+<meta property="og:image" content="https://reading-bible365.org/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 주바라봄 성경읽기">
+<meta name="twitter:description" content="창세기부터 요한계시록까지, 1년 1독을 위한 매일 성경읽기표입니다. 오늘의 말씀을 읽고 체크하세요.">
+<meta name="twitter:image" content="https://reading-bible365.org/icons/og-image.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/bootstrap.min.css">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<dialog id="pop" aria-labelledby="ptitle">
+<header class="phead"><div class="ptl"><h2 id="ptitle"></h2><span id="rd" class="badge bg-white text-success" hidden>✓ 읽음</span></div><div id="pdate" class="pdate"></div><div class="ptools"><button id="fplus" aria-label="글자 크게"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#fff"/><path d="M15 8v14M8 15h14" stroke="var(--bs-primary)" stroke-width="3" stroke-linecap="round" fill="none"/></svg></button><button id="fminus" aria-label="글자 작게"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#fff"/><path d="M8 15h14" stroke="var(--bs-primary)" stroke-width="3" stroke-linecap="round" fill="none"/></svg></button><button id="close" aria-label="닫기"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#fff"/><path d="M10 10l10 10M20 10 10 20" stroke="var(--bs-primary)" stroke-width="3" stroke-linecap="round" fill="none"/></svg></button></div></header>
+<div class="ptts d-flex flex-wrap gap-3 align-items-center justify-content-start" id="tts"><span id="ttsctl" class="d-flex flex-wrap gap-3 align-items-center"><span class="opt"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.8a6 6 0 0 1 0 8.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>자동 읽기 :</span><button id="play" class="btn btn-primary btn-sm" aria-label="읽어주기"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg></button><label for="rate" class="opt"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.5 11.5a6 6 0 1 1 11 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8 10 11 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10" r="1.3"/></svg>속도 :</label><select class="form-select form-select-sm w-auto" id="rate" aria-label="속도"><option value="0.25">0.25</option><option value="0.5">0.5</option><option value="0.75">0.75</option><option value="1" selected>1.0(일반)</option><option value="1.25">1.25</option><option value="1.5">1.5</option><option value="1.75">1.75</option><option value="2">2</option></select></span><span id="ttsno" class="small text-danger" hidden><span id="ttsnomsg">이 화면에서는 읽어주기를 지원하지 않습니다. Chrome이나 Safari에서 열어 주세요.</span> <a id="extopen" href="#" hidden>다른 브라우저로 열기</a></span><button id="mark" class="btn btn-sm btn-primary ms-auto">읽음</button><div id="ttshint" class="small text-muted w-100" hidden>iPhone은 벨소리 스위치가 무음이거나 볼륨이 낮으면 소리가 나지 않습니다. 소리가 안 나면 스위치와 볼륨을 확인해 주세요.</div></div>
+<div id="text" tabindex="0"></div>
+<footer class="pfoot"><button id="prev" class="pbtn" aria-label="이전 장"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>이전</button><button id="next" class="pbtn pf" aria-label="다음 장">다음<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></footer>
+</dialog>
+<dialog id="cfm" aria-labelledby="cfmmsg"><div class="px-3 py-2"><p id="cfmmsg" class="mb-2 small">읽은 기록을 모두 해제 하시겠습니까?</p><div class="d-flex gap-2 justify-content-end"><button id="cfmNo" class="btn btn-outline-secondary btn-sm">취소</button><button id="cfmYes" class="btn btn-danger btn-sm">해제</button></div></div></dialog>
+<main>
+<div class="hero"><div><h1 class="h3 m-0">2027 주바라봄 성경읽기</h1><div class="eng">DAILY BIBLE READING</div></div></div>
+<div class="card card-body shadow-sm mt-3"><div id="status" class="sub" role="status"></div>
+<div id="summary" class="mt-3"></div><div id="members" class="d-flex flex-wrap gap-2 mt-2"></div></div>
+<section id="today" class="card card-body shadow-sm border-primary mt-3"></section>
+<div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-4 mb-2"><h2 class="m-0">나의 읽기 현황<small class="eng">MY PROGRESS</small></h2><button id="reset" class="btn btn-outline-danger btn-sm">읽기 전체 해제</button></div>
+<div class="sub mb-2">초록색 줄은 완독한 날입니다. 범위를 누르면 말씀 본문이 열립니다. 읽기 전체 해제는 내 체크 기록만 해제합니다.</div>
+<div class="mb-2"><div class="d-flex gap-2"><input id="q" type="search" class="form-control form-control-sm" placeholder="범위 검색 (예: 창세기, 출애굽기 2장, 시편 119편)" aria-label="범위 검색" enterkeyhint="search" autocomplete="off"><button id="qbtn" type="button" class="btn btn-nav btn-sm px-3 flex-shrink-0">검색</button></div><div id="qmsg" class="sub mt-1" role="status"></div></div>
+<div id="year"></div>
+<h2>성경 목록<small class="eng">BIBLE LIST</small></h2>
+<div class="nav nav-tabs mb-3" role="tablist"><button class="nav-link" role="tab" data-tab="ot">구약</button><button class="nav-link" role="tab" data-tab="nt">신약</button></div>
+<div class="books" id="books"></div>
+<p class="sub">본문: 성경전서 개역한글판 (대한성서공회)</p>
+</main>
+<script src="/js/bible-data.js"></script>
+<script src="/js/theme.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/sw-register.js"></script>
+</body>
+</html>
