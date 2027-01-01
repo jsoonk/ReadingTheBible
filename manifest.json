@@ -1,0 +1,18 @@
+{
+  "name": "2027 주바라봄 성경읽기",
+  "short_name": "주바라봄",
+  "description": "창세기부터 요한계시록까지, 1년 1독을 위한 매일 성경읽기표입니다. 오늘의 말씀을 읽고 체크하세요.",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffe8eb",
+  "theme_color": "#c62828",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
